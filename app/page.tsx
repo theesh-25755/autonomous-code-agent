@@ -1,3 +1,8 @@
+function calculateTotal(price: any) {
+  // Intentionally bad code for the AI to catch
+  let tax = "0.05";
+  return price + tax; 
+}
 import Image from "next/image";
 
 export default function Home() {
