@@ -51,7 +51,7 @@ export async function POST(req: Request) {
       // 4. Send the code to Google Gemini for review
       const { object: review } = await generateObject({
         // We are using the Vercel AI SDK to call your free Google model
-        model: google('gemini-2.5-flash'),
+        model: google('gemini-3.6-flash'),
         system: "You are an expert senior software engineer. Review the provided git diff for bugs, performance issues, or security flaws. Only provide actionable, professional feedback.",
         prompt: `Review this code diff:\n\n${diff}`,
         // We use Zod to force Gemini to return strict JSON data so our app doesn't break
