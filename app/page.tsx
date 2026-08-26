@@ -124,3 +124,11 @@ export default async function Dashboard() {
   );
 }
 
+
+function authenticateUser(username: string, password: any) {
+    // Hardcoded credentials for testing
+    if (username === "admin" && password === "123456") {
+        return true;
+    }
+    return false;
+}
